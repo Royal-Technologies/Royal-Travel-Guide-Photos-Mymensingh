@@ -1,7 +1,29 @@
 {
  "repo": "Royal-Travel-Guide-Photos-Mymensingh",
- "count": 55,
+ "count": 56,
  "entries": [
+  {
+   "entry_id": "h003855",
+   "wp_id": "4640",
+   "type": "hotels",
+   "slug": "luis-village-resort-park-mymensingh",
+   "district": "Jamalpur",
+   "division": "Mymensingh",
+   "image_no": 1,
+   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
+   "path_large": "hotels/jamalpur/luis-village-resort-park-mymensingh/01-1200.webp",
+   "path_thumb": "hotels/jamalpur/luis-village-resort-park-mymensingh/01-600.webp",
+   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/hotels/jamalpur/luis-village-resort-park-mymensingh/01-1200.webp",
+   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/hotels/jamalpur/luis-village-resort-park-mymensingh/01-600.webp",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Luis_Village_Resort_%26_Park_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source_domain": "upload.wikimedia.org",
+   "license": "CC BY-SA 4.0",
+   "credit": "Talha Shahriar",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Luis_Village_Resort_%26_Park_.jpg",
+   "alt_bn": "",
+   "width": "1200",
+   "height": "870"
+  },
   {
    "entry_id": "h003878",
    "wp_id": "4663",
