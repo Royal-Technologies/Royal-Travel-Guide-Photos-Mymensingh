@@ -1,51 +1,7 @@
 {
  "repo": "Royal-Travel-Guide-Photos-Mymensingh",
- "count": 59,
+ "count": 55,
  "entries": [
-  {
-   "entry_id": "h002050",
-   "wp_id": "1785",
-   "type": "hotels",
-   "slug": "hotel-sonali-mymensingh-mymensingh",
-   "district": "Mymensingh",
-   "division": "Mymensingh",
-   "image_no": 1,
-   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
-   "path_large": "hotels/mymensingh/hotel-sonali-mymensingh-mymensingh/01-1200.webp",
-   "path_thumb": "hotels/mymensingh/hotel-sonali-mymensingh-mymensingh/01-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/hotels/mymensingh/hotel-sonali-mymensingh-mymensingh/01-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/hotels/mymensingh/hotel-sonali-mymensingh-mymensingh/01-600.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Sonali_Bank_Head_Office.jpg?utm_source=bn.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "source_domain": "upload.wikimedia.org",
-   "license": "CC BY 3.0",
-   "credit": "Bellayet",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Sonali_Bank_Head_Office.jpg",
-   "alt_bn": "",
-   "width": "1200",
-   "height": "900"
-  },
-  {
-   "entry_id": "h002264",
-   "wp_id": "2012",
-   "type": "hotels",
-   "slug": "sherpur-circuit-house",
-   "district": "Sherpur",
-   "division": "Mymensingh",
-   "image_no": 1,
-   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
-   "path_large": "hotels/sherpur/sherpur-circuit-house/01-1200.webp",
-   "path_thumb": "hotels/sherpur/sherpur-circuit-house/01-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/hotels/sherpur/sherpur-circuit-house/01-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/hotels/sherpur/sherpur-circuit-house/01-600.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Md_Murad_Hassan_distributing_financial_aid_to_journalists_affected_by_COVID-19_Sherpur_Circuit_House_2021-08-20_%28PID-0028016%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source_domain": "upload.wikimedia.org",
-   "license": "Public domain",
-   "credit": "Press Information Department",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Md_Murad_Hassan_distributing_financial_aid_to_journalists_affected_by_COVID-19_Sherpur_Circuit_House_2021-08-20_(PID-0028016).jpg",
-   "alt_bn": "শেরপুর সার্কিট হাউস",
-   "width": "1200",
-   "height": "859"
-  },
   {
    "entry_id": "h003878",
    "wp_id": "4663",
@@ -59,14 +15,14 @@
    "path_thumb": "hotels/netrokona/netrokona-circuit-house-netrokona/01-600.webp",
    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/hotels/netrokona/netrokona-circuit-house-netrokona/01-1200.webp",
    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/hotels/netrokona/netrokona-circuit-house-netrokona/01-600.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Md_Abdul_Hamid_exchanges_views_with_local_dignitaries_Netrokona_Circuit_House_2018-10-03_%28PID-0042214%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Netrokona_Circuit_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "source_domain": "upload.wikimedia.org",
-   "license": "Public domain",
-   "credit": "Press Information Department",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Md_Abdul_Hamid_exchanges_views_with_local_dignitaries_Netrokona_Circuit_House_2018-10-03_(PID-0042214).jpg",
+   "license": "CC BY-SA 4.0",
+   "credit": "Salim Khandoker",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Netrokona_Circuit_House.jpg",
    "alt_bn": "সার্কিট হাউস",
    "width": "1200",
-   "height": "428"
+   "height": "900"
   },
   {
    "entry_id": "h003878",
@@ -81,11 +37,11 @@
    "path_thumb": "hotels/netrokona/netrokona-circuit-house-netrokona/02-600.webp",
    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/hotels/netrokona/netrokona-circuit-house-netrokona/02-1200.webp",
    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/hotels/netrokona/netrokona-circuit-house-netrokona/02-600.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Netrokona_Circuit_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Netrokona_Circuit_House_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "source_domain": "upload.wikimedia.org",
-   "license": "CC BY-SA 4.0",
-   "credit": "Salim Khandoker",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Netrokona_Circuit_House.jpg",
+   "license": "CC BY-SA 3.0",
+   "credit": "Salim_Khandoker",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Netrokona_Circuit_House_.jpg",
    "alt_bn": "সার্কিট হাউস",
    "width": "1200",
    "height": "900"
@@ -103,28 +59,6 @@
    "path_thumb": "hotels/netrokona/netrokona-circuit-house-netrokona/03-600.webp",
    "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/hotels/netrokona/netrokona-circuit-house-netrokona/03-1200.webp",
    "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/hotels/netrokona/netrokona-circuit-house-netrokona/03-600.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Netrokona_Circuit_House_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source_domain": "upload.wikimedia.org",
-   "license": "CC BY-SA 3.0",
-   "credit": "Salim_Khandoker",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Netrokona_Circuit_House_.jpg",
-   "alt_bn": "সার্কিট হাউস",
-   "width": "1200",
-   "height": "900"
-  },
-  {
-   "entry_id": "h003878",
-   "wp_id": "4663",
-   "type": "hotels",
-   "slug": "netrokona-circuit-house-netrokona",
-   "district": "Netrokona",
-   "division": "Mymensingh",
-   "image_no": 4,
-   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
-   "path_large": "hotels/netrokona/netrokona-circuit-house-netrokona/04-1200.webp",
-   "path_thumb": "hotels/netrokona/netrokona-circuit-house-netrokona/04-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/hotels/netrokona/netrokona-circuit-house-netrokona/04-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/hotels/netrokona/netrokona-circuit-house-netrokona/04-600.webp",
    "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Road_in_front_of_Netrokona_Circuit_House_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "source_domain": "upload.wikimedia.org",
    "license": "CC BY-SA 3.0",
@@ -133,28 +67,6 @@
    "alt_bn": "সার্কিট হাউস",
    "width": "1200",
    "height": "900"
-  },
-  {
-   "entry_id": "h003878",
-   "wp_id": "4663",
-   "type": "hotels",
-   "slug": "netrokona-circuit-house-netrokona",
-   "district": "Netrokona",
-   "division": "Mymensingh",
-   "image_no": 5,
-   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
-   "path_large": "hotels/netrokona/netrokona-circuit-house-netrokona/05-1200.webp",
-   "path_thumb": "hotels/netrokona/netrokona-circuit-house-netrokona/05-600.webp",
-   "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/hotels/netrokona/netrokona-circuit-house-netrokona/05-1200.webp",
-   "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/hotels/netrokona/netrokona-circuit-house-netrokona/05-600.webp",
-   "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Sultan_Salahuddin_Tuku%2C_Habibur_Rashid%2C_and_Lutfozzaman_Babar_at_Netrokona_Circuit_House%2C_2026-07-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source_domain": "upload.wikimedia.org",
-   "license": "Public domain",
-   "credit": "Press Information Department",
-   "credit_url": "https://commons.wikimedia.org/wiki/File:Sultan_Salahuddin_Tuku,_Habibur_Rashid,_and_Lutfozzaman_Babar_at_Netrokona_Circuit_House,_2026-07-03.jpg",
-   "alt_bn": "সার্কিট হাউস",
-   "width": "1200",
-   "height": "732"
   },
   {
    "entry_id": "p000032",
@@ -175,8 +87,8 @@
    "credit": "Raiyan",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Charcoaled_tree_branch_birishiri.jpg",
    "alt_bn": "বিরিশিরি",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000032",
@@ -307,8 +219,8 @@
    "credit": "Sajid Reza Karim",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Front_view_of_Alexander_Castle.jpg",
    "alt_bn": "আলেকজান্ডার ক্যাসেল",
-   "width": 1200,
-   "height": 904
+   "width": "1200",
+   "height": "904"
   },
   {
    "entry_id": "p000048",
@@ -373,8 +285,8 @@
    "credit": "Ibrahim Husain Meraj",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Clear_sky_in_Bangladesh_Agricultural_University_01.JPG",
    "alt_bn": "বাংলাদেশ কৃষি বিশ্ববিদ্যালয়",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000098",
@@ -549,8 +461,8 @@
    "credit": "Tarek 28Mahmud",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%95%E0%A6%BE%E0%A6%87%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%B2_%E0%A6%AC%E0%A7%83%E0%A6%95%E0%A7%8D%E0%A6%B7,_%E0%A6%AC%E0%A7%8B%E0%A6%9F%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2_%E0%A6%97%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A7%87%E0%A6%A8,_%E0%A6%AE%E0%A6%AF%E0%A6%BC%E0%A6%AE%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9.jpg",
    "alt_bn": "বোটানিক্যাল গার্ডেন, ময়মনসিংহ",
-   "width": 900,
-   "height": 1200
+   "width": "900",
+   "height": "1200"
   },
   {
    "entry_id": "p000171",
@@ -571,8 +483,8 @@
    "credit": "Raenshs",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B6%E0%A7%80%E0%A6%A4%E0%A7%87%E0%A6%B0_%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%AA%E0%A7%81%E0%A6%A4%E0%A7%8D%E0%A6%B0.jpg",
    "alt_bn": "ব্রহ্মপুত্র নদ",
-   "width": 1200,
-   "height": 527
+   "width": "1200",
+   "height": "527"
   },
   {
    "entry_id": "p000171",
@@ -659,8 +571,8 @@
    "credit": "Anup Sadi",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Doyamoyee_Temple,_Jamalpur_(21).jpg",
    "alt_bn": "দয়াময়ী মন্দির",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p000237",
@@ -703,8 +615,8 @@
    "credit": "Rayhan Mahmud",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%B8%E0%A6%BE%E0%A6%B9%E0%A7%87%E0%A6%AC%E0%A6%BE_%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A7%87_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg",
    "alt_bn": "মাইসাহেবা জামে মসজিদ",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000454",
@@ -835,8 +747,8 @@
    "credit": "Rayhan Mahmud",
    "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%86%E0%A6%9F%E0%A6%86%E0%A6%A8%E0%A7%80_%E0%A6%9C%E0%A6%AE%E0%A6%BF%E0%A6%A6%E0%A6%BE%E0%A6%B0_%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF_%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A6%B0_%E0%A6%A6%E0%A6%BF%E0%A6%95.jpg",
    "alt_bn": "মুক্তাগাছা জমিদার বাড়ি",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p000508",
@@ -967,8 +879,8 @@
    "credit": "Badal Chandra Sarker",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Sontoshpur_Rubber_Garden.jpg",
    "alt_bn": "সন্তোষপুর রাবার বাগান",
-   "width": 1200,
-   "height": 675
+   "width": "1200",
+   "height": "675"
   },
   {
    "entry_id": "p000692",
@@ -989,8 +901,8 @@
    "credit": "Farruk Ahmed Bhuiyan",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Shoshi_Lodge_(%E0%A6%B6%E0%A6%B6%E0%A7%80_%E0%A6%B2%E0%A6%9C).jpg",
    "alt_bn": "শশী লজ",
-   "width": 1200,
-   "height": 799
+   "width": "1200",
+   "height": "799"
   },
   {
    "entry_id": "p000692",
@@ -1187,8 +1099,8 @@
    "credit": "Nahian",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Shrine_of_Hazrat_Shah_Jamal,_Jamalpur_(3).jpg",
    "alt_bn": "শাহ জামালের মাজার",
-   "width": 1200,
-   "height": 900
+   "width": "1200",
+   "height": "900"
   },
   {
    "entry_id": "p001185",
@@ -1231,8 +1143,8 @@
    "credit": "Shariful Islam Masum",
    "credit_url": "https://commons.wikimedia.org/wiki/File:Modhutila_eco_park_tower_view.jpg",
    "alt_bn": "মধুটিলা ইকোপার্ক",
-   "width": 1200,
-   "height": 800
+   "width": "1200",
+   "height": "800"
   },
   {
    "entry_id": "p001612",
