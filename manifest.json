@@ -1298,6 +1298,50 @@
   "height": "1200"
  },
  {
+  "entry_id": "p002250",
+  "wp_id": "",
+  "type": "places",
+  "slug": "bishyanath-temple-mymensingh",
+  "district": "Mymensingh",
+  "division": "Mymensingh",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Mymensingh",
+  "path_large": "places/mymensingh/bishyanath-temple-mymensingh/01-1200.webp",
+  "path_thumb": "places/mymensingh/bishyanath-temple-mymensingh/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/mymensingh/bishyanath-temple-mymensingh/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/mymensingh/bishyanath-temple-mymensingh/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%A8%E0%A6%BE%E0%A6%A5_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%2C%E0%A6%AA%E0%A6%BE%E0%A6%9F%E0%A6%97%E0%A7%81%E0%A6%A6%E0%A6%BE%E0%A6%AE.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Dip paul & Durga puja in mymensingh",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%A8%E0%A6%BE%E0%A6%A5_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%2C%E0%A6%AA%E0%A6%BE%E0%A6%9F%E0%A6%97%E0%A7%81%E0%A6%A6%E0%A6%BE%E0%A6%AE.jpg",
+  "alt_bn": "বিশ্বনাথ মন্দির",
+  "width": 800,
+  "height": 1200
+ },
+ {
+  "entry_id": "p002250",
+  "wp_id": "",
+  "type": "places",
+  "slug": "bishyanath-temple-mymensingh",
+  "district": "Mymensingh",
+  "division": "Mymensingh",
+  "image_no": 2,
+  "repo": "Royal-Travel-Guide-Photos-Mymensingh",
+  "path_large": "places/mymensingh/bishyanath-temple-mymensingh/02-1200.webp",
+  "path_thumb": "places/mymensingh/bishyanath-temple-mymensingh/02-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/mymensingh/bishyanath-temple-mymensingh/02-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/mymensingh/bishyanath-temple-mymensingh/02-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/%E0%A6%9C%E0%A7%8B%E0%A6%A1%E0%A6%BC_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%28%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%BE_%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%A8%E0%A6%BE%E0%A6%A5_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0%29.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Topumym",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%9C%E0%A7%8B%E0%A6%A1%E0%A6%BC_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%28%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%BE_%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%A8%E0%A6%BE%E0%A6%A5_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0%29.jpg",
+  "alt_bn": "বিশ্বনাথ মন্দির",
+  "width": 1200,
+  "height": 800
+ },
+ {
   "entry_id": "p001930",
   "wp_id": "",
   "type": "places",
@@ -2734,7 +2778,7 @@
   "slug": "chandradinga-netrokona",
   "district": "Netrokona",
   "division": "Mymensingh",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
   "path_large": "places/netrokona/chandradinga-netrokona/01-1200.webp",
   "path_thumb": "places/netrokona/chandradinga-netrokona/01-600.webp",
@@ -2746,8 +2790,8 @@
   "credit": "Redmin",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chandradinga_from_a_distance_21.jpg",
   "alt_bn": "চন্দ্রডিঙ্গা",
-  "width": 1200,
-  "height": 442
+  "width": "1200",
+  "height": "442"
  },
  {
   "entry_id": "p002174",
@@ -2756,7 +2800,7 @@
   "slug": "chandradinga-netrokona",
   "district": "Netrokona",
   "division": "Mymensingh",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
   "path_large": "places/netrokona/chandradinga-netrokona/02-1200.webp",
   "path_thumb": "places/netrokona/chandradinga-netrokona/02-600.webp",
@@ -2768,8 +2812,8 @@
   "credit": "Redmin",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chandradinga_from_a_distance_01.jpg",
   "alt_bn": "চন্দ্রডিঙ্গা",
-  "width": 1200,
-  "height": 717
+  "width": "1200",
+  "height": "717"
  },
  {
   "entry_id": "p002174",
@@ -2778,7 +2822,7 @@
   "slug": "chandradinga-netrokona",
   "district": "Netrokona",
   "division": "Mymensingh",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
   "path_large": "places/netrokona/chandradinga-netrokona/03-1200.webp",
   "path_thumb": "places/netrokona/chandradinga-netrokona/03-600.webp",
@@ -2790,8 +2834,8 @@
   "credit": "Redmin",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chandradinga_from_a_distance_02.jpg",
   "alt_bn": "চন্দ্রডিঙ্গা",
-  "width": 1200,
-  "height": 805
+  "width": "1200",
+  "height": "805"
  },
  {
   "entry_id": "p002174",
@@ -2800,7 +2844,7 @@
   "slug": "chandradinga-netrokona",
   "district": "Netrokona",
   "division": "Mymensingh",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
   "path_large": "places/netrokona/chandradinga-netrokona/04-1200.webp",
   "path_thumb": "places/netrokona/chandradinga-netrokona/04-600.webp",
@@ -2812,8 +2856,8 @@
   "credit": "Redmin",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chandradinga_from_a_distance_03.jpg",
   "alt_bn": "চন্দ্রডিঙ্গা",
-  "width": 1200,
-  "height": 904
+  "width": "1200",
+  "height": "904"
  },
  {
   "entry_id": "p002174",
@@ -2822,7 +2866,7 @@
   "slug": "chandradinga-netrokona",
   "district": "Netrokona",
   "division": "Mymensingh",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
   "path_large": "places/netrokona/chandradinga-netrokona/05-1200.webp",
   "path_thumb": "places/netrokona/chandradinga-netrokona/05-600.webp",
@@ -2834,8 +2878,8 @@
   "credit": "Redmin",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chandradinga_from_a_distance_04.jpg",
   "alt_bn": "চন্দ্রডিঙ্গা",
-  "width": 1200,
-  "height": 608
+  "width": "1200",
+  "height": "608"
  },
  {
   "entry_id": "p002174",
@@ -2844,7 +2888,7 @@
   "slug": "chandradinga-netrokona",
   "district": "Netrokona",
   "division": "Mymensingh",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
   "path_large": "places/netrokona/chandradinga-netrokona/06-1200.webp",
   "path_thumb": "places/netrokona/chandradinga-netrokona/06-600.webp",
@@ -2856,8 +2900,8 @@
   "credit": "Redmin",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Chandradinga_from_a_distance_05.jpg",
   "alt_bn": "চন্দ্রডিঙ্গা",
-  "width": 1200,
-  "height": 670
+  "width": "1200",
+  "height": "670"
  },
  {
   "entry_id": "p001949",
