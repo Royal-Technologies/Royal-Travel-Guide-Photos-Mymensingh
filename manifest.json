@@ -842,7 +842,7 @@
   "slug": "kamalpur-battlefield-jamalpur",
   "district": "Jamalpur",
   "division": "Mymensingh",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
   "path_large": "places/jamalpur/kamalpur-battlefield-jamalpur/01-1200.webp",
   "path_thumb": "places/jamalpur/kamalpur-battlefield-jamalpur/01-600.webp",
@@ -854,8 +854,8 @@
   "credit": "Firuz Ahmmed",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Kamalpur_Memorial%2C_Bakshigonj%2C_Jamalpur.jpg",
   "alt_bn": "কামালপুর যুদ্ধক্ষেত্র",
-  "width": 1200,
-  "height": 675
+  "width": "1200",
+  "height": "675"
  },
  {
   "entry_id": "p002295",
@@ -1320,6 +1320,28 @@
   "height": "1200"
  },
  {
+  "entry_id": "p000072",
+  "wp_id": 554,
+  "type": "places",
+  "slug": "atharabari-zamidar-bari-mymensingh",
+  "district": "Mymensingh",
+  "division": "Mymensingh",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Mymensingh",
+  "path_large": "places/mymensingh/atharabari-zamidar-bari-mymensingh/01-1200.webp",
+  "path_thumb": "places/mymensingh/atharabari-zamidar-bari-mymensingh/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/mymensingh/atharabari-zamidar-bari-mymensingh/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Mymensingh@main/places/mymensingh/atharabari-zamidar-bari-mymensingh/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/%E0%A6%86%E0%A6%A0%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A7%80_%E0%A6%9C%E0%A6%AE%E0%A6%BF%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A7%80.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "SNPanikkumarnandi",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%86%E0%A6%A0%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A7%80_%E0%A6%9C%E0%A6%AE%E0%A6%BF%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A7%80.jpg",
+  "alt_bn": "আঠারবাড়ী জমিদার বাড়ী",
+  "width": 640,
+  "height": 398
+ },
+ {
   "entry_id": "p000098",
   "wp_id": "580",
   "type": "places",
@@ -1458,7 +1480,7 @@
   "slug": "bijoy-71-mymensingh",
   "district": "Mymensingh",
   "division": "Mymensingh",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
   "path_large": "places/mymensingh/bijoy-71-mymensingh/01-1200.webp",
   "path_thumb": "places/mymensingh/bijoy-71-mymensingh/01-600.webp",
@@ -1470,8 +1492,8 @@
   "credit": "No machine-readable author provided. Hermitage17 assumed (based on copyright claims).",
   "credit_url": "https://commons.wikimedia.org/wiki/File:BAU_71monument1.jpg",
   "alt_bn": "বিজয় '৭১",
-  "width": 1200,
-  "height": 900
+  "width": "1200",
+  "height": "900"
  },
  {
   "entry_id": "p002395",
@@ -1480,7 +1502,7 @@
   "slug": "bijoy-71-mymensingh",
   "district": "Mymensingh",
   "division": "Mymensingh",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
   "path_large": "places/mymensingh/bijoy-71-mymensingh/02-1200.webp",
   "path_thumb": "places/mymensingh/bijoy-71-mymensingh/02-600.webp",
@@ -1492,8 +1514,8 @@
   "credit": "Wasiul Bahar",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Bijoy_71_at_Bangladesh_Agricultural_University_2.jpg",
   "alt_bn": "বিজয় '৭১",
-  "width": 1200,
-  "height": 904
+  "width": "1200",
+  "height": "904"
  },
  {
   "entry_id": "p002395",
@@ -1502,7 +1524,7 @@
   "slug": "bijoy-71-mymensingh",
   "district": "Mymensingh",
   "division": "Mymensingh",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
   "path_large": "places/mymensingh/bijoy-71-mymensingh/03-1200.webp",
   "path_thumb": "places/mymensingh/bijoy-71-mymensingh/03-600.webp",
@@ -1514,8 +1536,8 @@
   "credit": "Wasiul Bahar",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Bijoy_71_at_Bangladesh_Agricultural_University%28BAU%29_2.jpg",
   "alt_bn": "বিজয় '৭১",
-  "width": 1200,
-  "height": 830
+  "width": "1200",
+  "height": "830"
  },
  {
   "entry_id": "p002395",
@@ -1524,7 +1546,7 @@
   "slug": "bijoy-71-mymensingh",
   "district": "Mymensingh",
   "division": "Mymensingh",
-  "image_no": 4,
+  "image_no": "4",
   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
   "path_large": "places/mymensingh/bijoy-71-mymensingh/04-1200.webp",
   "path_thumb": "places/mymensingh/bijoy-71-mymensingh/04-600.webp",
@@ -1536,8 +1558,8 @@
   "credit": "Wasiul Bahar",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Bijoy_71_at_Bangladesh_Agricultural_University%28BAU%29.jpg",
   "alt_bn": "বিজয় '৭১",
-  "width": 828,
-  "height": 1200
+  "width": "828",
+  "height": "1200"
  },
  {
   "entry_id": "p002395",
@@ -1546,7 +1568,7 @@
   "slug": "bijoy-71-mymensingh",
   "district": "Mymensingh",
   "division": "Mymensingh",
-  "image_no": 5,
+  "image_no": "5",
   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
   "path_large": "places/mymensingh/bijoy-71-mymensingh/05-1200.webp",
   "path_thumb": "places/mymensingh/bijoy-71-mymensingh/05-600.webp",
@@ -1558,8 +1580,8 @@
   "credit": "Wasiul Bahar",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Bijoy_71_at_Bangladesh_Agricultural_University.jpg",
   "alt_bn": "বিজয় '৭১",
-  "width": 1200,
-  "height": 904
+  "width": "1200",
+  "height": "904"
  },
  {
   "entry_id": "p002395",
@@ -1568,7 +1590,7 @@
   "slug": "bijoy-71-mymensingh",
   "district": "Mymensingh",
   "division": "Mymensingh",
-  "image_no": 6,
+  "image_no": "6",
   "repo": "Royal-Travel-Guide-Photos-Mymensingh",
   "path_large": "places/mymensingh/bijoy-71-mymensingh/06-1200.webp",
   "path_thumb": "places/mymensingh/bijoy-71-mymensingh/06-600.webp",
@@ -1580,8 +1602,8 @@
   "credit": "Mrb Rafi",
   "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%AF%E0%A6%BC_%E0%A7%AD%E0%A7%A7%2C_%E0%A6%AC%E0%A6%BE%E0%A6%95%E0%A7%83%E0%A6%AC%E0%A6%BF.jpg",
   "alt_bn": "বিজয় '৭১",
-  "width": 930,
-  "height": 1200
+  "width": "930",
+  "height": "1200"
  },
  {
   "entry_id": "p000145",
